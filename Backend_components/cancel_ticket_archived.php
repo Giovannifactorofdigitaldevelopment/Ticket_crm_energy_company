@@ -1,5 +1,6 @@
 <?php
 session_start();
+require __DIR__ . '/config.php'; // credenziali DB (DB_HOST, DB_NAME, DB_USER, DB_PASS): file escluso da Git
 header('Content-Type: application/json; charset=utf-8');
 
 // solo utenti autenticati (stessa sessione di main071.php)
@@ -18,10 +19,10 @@ if (!is_array($dati) || !isset($dati['ID']) || !is_numeric($dati['ID'])) {
 }
 $id = (int)$dati['ID'];
 
-$servername = "31.11.38.21"; // O l'IP del NAS
-$username = "Sql1912322";       // Utente MariaDB
-$password = "1173151Asx.x37"; // Password definita nell'installazione MariaDB
-$dbname = "Sql1912322_3";
+$servername = DB_HOST;
+$username = DB_USER;
+$password = DB_PASS;
+$dbname = DB_NAME;
 
 try {
     $conn = new PDO("mysql:host=$servername;dbname=$dbname;charset=utf8mb4", $username, $password);
@@ -58,3 +59,4 @@ try {
     http_response_code(500);
     echo json_encode(['success' => false, 'error' => 'Errore database']);
 }
+
