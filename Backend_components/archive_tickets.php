@@ -4,6 +4,7 @@
 // Input  (POST, JSON): { "ID": <int>, "stato": "CHIUSO" | "APERTO" }
 // Output (JSON):       { "success": true, "ID": <int> } | { "success": false, "error": "..." }
 session_start();
+require __DIR__ . '/config.php'; // credenziali DB (DB_HOST, DB_NAME, DB_USER, DB_PASS): file escluso da Git
 header('Content-Type: application/json; charset=utf-8');
 
 function risposta($codice, $dati) {
@@ -41,10 +42,10 @@ if ($nuovo_stato !== 'CHIUSO' && $nuovo_stato !== 'APERTO') {
 $stato_attuale = ($nuovo_stato === 'CHIUSO') ? 'APERTO' : 'CHIUSO';
 $chiusura = ($nuovo_stato === 'CHIUSO') ? 1 : 0;
 
-$servername = "31.11.38.21";
-$username = "Sql1912322";
-$password = "1173151Asx.x37";
-$dbname = "Sql1912322_3";
+$servername = DB_HOST;
+$username = DB_USER;
+$password = DB_PASS;
+$dbname = DB_NAME;
 
 try {
 	$conn = new PDO("mysql:host=$servername;dbname=$dbname;charset=utf8mb4", $username, $password, [
