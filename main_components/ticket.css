@@ -1,0 +1,3808 @@
+/* ticket.css - regole CSS della pagina TICKET copiate (non rimosse) da css/main.css e css/giovanni_test.css.
+   Ogni regola e' preceduta dalla riga di origine. Ordine = ordine di caricamento (main.css poi giovanni_test.css). */
+
+
+/* ================= DA main.css ================= */
+
+/* main.css riga 51 */
+#lista_ticket{
+    width:100px;
+    height: 37px;
+    position:relative;
+    left: 300px;
+    top: 60px;
+    background-color: transparent;
+    overflow:hidden;
+    z-index: 0;
+}
+
+/* main.css riga 417 */
+.add_ticket{
+    width: 157px;
+    height: 57px;
+    position: fixed;
+    bottom: 78px;
+    background-color: #A28370;
+    display: none;
+    z-index: 12;
+    overflow: hidden;
+    /* border: 1px solid black; */
+    cursor: pointer;
+    background-image: url(img/plus.svg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 33%;
+    -webkit-box-shadow: 0px 0px 21px 0px #1a1a1a;
+    -moz-box-shadow: 0px 0px 21px 0px #1a1a1a;
+    box-shadow: 0px 3px 7px 0px #1a1a1a;
+
+}
+
+/* main.css riga 437 */
+@keyframes anim_add_ticket{
+		from{
+			-webkit-transform: scale(1.0);
+			-moz-transform: scale(1.0);
+			-ms-transform: scale(1.0);
+			-o-transform: scale(1.0);
+			transform: scale(1.0);
+			background-color: #878787;
+		}
+		to {
+			-webkit-transform: scale(1.11);
+			-moz-transform: scale(1.11);
+			-ms-transform: scale(1.11);
+			-o-transform: scale(1.11);
+			transform: scale(1.11);
+			background-color: #0F9100;
+		}
+	}
+
+/* main.css riga 455 */
+@-moz-keyframes anim_add_ticket{
+		from{
+			-webkit-transform: scale(1.0);
+			-moz-transform: scale(1.0);
+			-ms-transform: scale(1.0);
+			-o-transform: scale(1.0);
+			transform: scale(1.0);
+			background-color: #878787;
+		}
+		to {
+			-webkit-transform: scale(1.11);
+			-moz-transform: scale(1.11);
+			-ms-transform: scale(1.11);
+			-o-transform: scale(1.11);
+			transform: scale(1.11);
+			background-color: #0F9100;
+		}
+
+	}
+
+/* main.css riga 474 */
+@-webkit-keyframes anim_add_ticket{
+		from{
+			-webkit-transform: scale(1.0);
+			-moz-transform: scale(1.0);
+			-ms-transform: scale(1.0);
+			-o-transform: scale(1.0);
+			transform: scale(1.0);
+			background-color: #A28370;
+		}
+		to {
+			-webkit-transform: scale(1.11);
+			-moz-transform: scale(1.11);
+			-ms-transform: scale(1.11);
+			-o-transform: scale(1.11);
+			transform: scale(1.11);
+			background-color: #0F9100;
+		}
+	}
+
+/* main.css riga 492 */
+@keyframes anim_add_ticket_back{
+		from{
+			-webkit-transform: scale(1.11);
+			-moz-transform: scale(1.11);
+			-ms-transform: scale(1.11);
+			-o-transform: scale(1.11);
+			transform: scale(1.11);
+			background-color: #0F9100;
+		}
+		to {
+			-webkit-transform: scale(1.0);
+			-moz-transform: scale(1.0);
+			-ms-transform: scale(1.0);
+			-o-transform: scale(1.0);
+			transform: scale(1.0);
+			background-color: #A28370;
+		}
+	}
+
+/* main.css riga 510 */
+@-moz-keyframes anim_add_ticket_back{
+		from{
+			-webkit-transform: scale(1.11);
+			-moz-transform: scale(1.11);
+			-ms-transform: scale(1.11);
+			-o-transform: scale(1.11);
+			transform: scale(1.11);
+			background-color: #0F9100;
+		}
+		to {
+			-webkit-transform: scale(1.0);
+			-moz-transform: scale(1.0);
+			-ms-transform: scale(1.0);
+			-o-transform: scale(1.0);
+			transform: scale(1.0);
+			background-color: #A28370;
+		}
+
+	}
+
+/* main.css riga 529 */
+@-webkit-keyframes anim_add_ticket_back{
+		from{
+			-webkit-transform: scale(1.11);
+			-moz-transform: scale(1.11);
+			-ms-transform: scale(1.11);
+			-o-transform: scale(1.11);
+			transform: scale(1.11);
+			background-color: #0F9100;
+		}
+		to {
+			-webkit-transform: scale(1.0);
+			-moz-transform: scale(1.0);
+			-ms-transform: scale(1.0);
+			-o-transform: scale(1.0);
+			transform: scale(1.0);
+			background-color: #A28370;
+		}
+	}
+
+/* main.css riga 547 */
+.anim_add_ticket{
+		-webkit-animation: anim_add_ticket 0.1s  linear forwards;
+		-moz-animation: anim_add_ticket 0.1s  linear forwards;
+		-ms-animation: anim_add_ticket 0.1s  linear forwards;
+		-o-animation: anim_add_ticket 0.1s  linear forwards;
+		animation: anim_add_ticket 0.1s  linear forwards;
+	}
+
+/* main.css riga 554 */
+.anim_add_ticket_back{
+		-webkit-animation: anim_add_ticket_back 0.1s  linear forwards;
+		-moz-animation: anim_add_ticket_back 0.1s  linear forwards;
+		-ms-animation: anim_add_ticket_back 0.1s  linear forwards;
+		-o-animation: anim_add_ticket_back 0.1s  linear forwards;
+		animation: anim_add_ticket_back 0.1s  linear forwards;
+	}
+
+/* main.css riga 961 */
+#top_menu_ticket {
+	width: 700px;
+	height: 51px;
+	position: fixed;
+	top:0px;
+	left: 50%;
+	display:none;
+	z-index: 12;
+	background-color: #dedede;
+	/*opacity: 0.17;*/
+	background-color: rgba(222, 222, 222, 0.17); /* solo sfondo trasparente */
+  /* rimuovi opacity: 0.17; */ 
+}
+
+/* main.css riga 1533 */
+#filter_day_ticket {
+	position: fixed;
+    top: 5px;
+    left: 414px;
+    width: 50px;
+    height: 40px;
+	user-select: none;
+	cursor: pointer;
+    text-shadow: 2px 2px 0px #333;
+    background-color: #333;
+}
+
+/* main.css riga 1544 */
+#icon_arrow_day_left {
+	position: fixed;
+    top: 0px;
+    left: 387px;
+    border-radius: 4px;
+    width: 63px;
+    height: 51px;
+    background-color: #333;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* main.css riga 1556 */
+#icon_arrow_day_left:hover {
+	background-color: #908888;
+}
+
+/* main.css riga 1559 */
+#icon_arrow_day_right {
+	position: fixed;
+    top: 0px;
+    left: 1089px;
+    border-radius: 4px;
+    width: 64px; 
+    height: 51px;
+    background-color: #333;
+    display: flex;
+    align-items: center;
+    justify-content: center
+}
+
+/* main.css riga 1571 */
+#icon_arrow_day_right:hover {
+	background-color: #908888;
+}
+
+/* main.css riga 1586 */
+#container_ticket{
+	width: 830px;
+    height: 680px;
+    position: fixed; 
+    top: 130px;
+    left: 230px;
+	border-radius: 7px;
+    background-color: #878787; 
+	/*overflow: hidden;*/
+	display:none;
+	z-index:11;
+	box-sizing: border-box;
+}
+
+/* main.css riga 1599 */
+#container_archive_ticket{
+	width: 830px;
+    height: 680px;
+    position: fixed; 
+    top: 130px;
+    left: 230px;
+    background-color:rgb(179, 179, 179); 
+	overflow: hidden;
+	display:none;
+	z-index:11;
+	box-sizing: border-box;
+}
+
+/* main.css riga 2113 */
+#modal_dropdown_ticket_new_base{
+	position: fixed;
+    top: 0px;
+    left: 0px;
+    width: 100%;
+    height: 110%;
+    background: rgb(98 72 39);
+    /*background-image: url(../img/pngtree-cork-board-texture-clipboard-backdrop-information-photo-image_14314682.png);
+    background-size: 50%;
+    background-repeat: repeat;*/
+    z-index: 115;
+	display: none;
+}
+
+/* main.css riga 2126 */
+#modal_dropdown_ticket_new{
+	position: fixed;
+    top: 0px;
+    left: 0px;
+    width: 100%;
+    height: 110%;
+    background: rgb(236 230 225 / 57%);
+    background-image: url(../img/pngtree-cork-board-texture-clipboard-backdrop-information-photo-image_14314682.png);
+    background-size: 50%;
+    background-repeat: repeat;
+    z-index: 115;
+	display: none;
+}
+
+/* main.css riga 2332 */
+#savestate_ticket{
+	position: fixed;
+	width: 0;
+	height: 100px;
+	top:50%;
+	margin-top:-50px;
+	left: 0px;
+	z-index: 9999999;
+	background-color: red;
+	overflow: hidden;
+}
+
+/* main.css riga 2343 */
+#savestate_ticket_title {
+	position: absolute;
+    width: 100%;
+    height: 100px;
+    top: 50%;
+    font-size: 57px;
+    font-weight: 700;
+    color: fff;
+    line-height: 100px;
+    margin-top: -50px;
+    text-align: center;
+    left: 50%;
+    margin-left: -44%;
+    z-index: 100000;
+    /*background-color: #007700;*/
+    overflow: hidden;
+	text-shadow: 0px 0px 11px #111;
+	display: none; 
+}
+
+
+/* ================= DA giovanni_test.css ================= */
+
+/* giovanni_test.css riga 1796 */
+.contatore_rubrica_archiviati {
+    position: absolute;
+    top: 9px;
+    left: 135px;
+    width: 40px;
+    height: 28px;
+    margin-left: 7px;
+    min-width: 20px;
+    border-radius: 4px;
+    background-color: #434343;
+    border: 1px solid #7c7c7c;
+    color: #fff;
+    font-size: 17px;
+    font-weight: 700;
+    box-sizing: border-box;
+    text-shadow: 1px 1px 3px #000;
+}
+
+/* giovanni_test.css riga 1813 */
+.contatore_ticket_totale {
+    position: absolute;
+    top: 15px;
+    left: 97px;
+    width: 40px;
+    height: 28px;
+    margin-left: 7px;
+    min-width: 20px;
+    border-radius: 4px;
+    background-color: #434343;
+    border: 1px solid #7c7c7c;
+    color: #fff;
+    font-size: 17px;
+    font-weight: 700;
+    box-sizing: border-box;
+	text-shadow: 1px 1px 3px #000;
+}
+
+/* giovanni_test.css riga 1830 */
+.contatore_ticket_totale_alert {   
+    background-color: #ff0000;
+    color: #fff;
+}
+
+/* giovanni_test.css riga 1843 */
+.contatore_ticket_num {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 100%;
+	background-color: red;
+    transform: translateY(-50%);
+    text-align: center;
+}
+
+/* giovanni_test.css riga 1852 */
+.contatore_ticket_alert {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 100%;
+	background-color: red;
+    transform: translateY(-50%);
+    text-align: center;
+}
+
+/* giovanni_test.css riga 3392 */
+.field_dropdown {
+    position: fixed;
+    top: 334px;
+    left: 927px;
+    width: 140px;
+    background-color: #003ea5;
+    z-index: 9000;
+    overflow-y: auto;
+    display: none;
+}
+
+/* giovanni_test.css riga 3402 */
+.field_tipo_electro {
+ background_color: #ad4607;
+}
+
+/* giovanni_test.css riga 3405 */
+.field_tipo:hover {
+	background-color:red;
+}
+
+/* giovanni_test.css riga 4052 */
+#container_riga_ticket_new {
+    width: 816px;
+    position: absolute;
+    bottom: 7px;
+    left: 10px;
+    top: 179px;
+    background-color: #676767;
+    z-index: 117;
+    /*overflow: hidden;*/
+    border-radius: 11px;
+    display: none;
+}
+
+/* giovanni_test.css riga 4335 */
+#selector_gravity {
+    width: 0px;
+    position: absolute;
+    right: 79px;
+    height: 121px;
+    top: 2px;
+    background-color: #cb8e00;
+    z-index: 167;
+    overflow: hidden;
+    border-radius: 5px;
+	display: flex;
+	justify-content: center;
+    align-items: center;
+	gap:11px;
+}
+
+/* giovanni_test.css riga 4355 */
+#recipients_ticker {
+	flex: 1 1 auto;
+	overflow: hidden;
+	height: 100%;
+	position: relative;
+}
+
+/* giovanni_test.css riga 4361 */
+#recipients_list_dropdown {
+	position: absolute;
+    top: 4px;
+    left: 402px;
+    background-color: #333;
+    align-items: center;
+    font-weight: 600;
+    width: 120px;
+    height: 200px;
+    gap: 7px;
+    font-size: 17px;
+    font-family: "Roboto Condensed", sans-serif;
+    white-space: nowrap;
+    display: none;
+    z-index: 9000;
+}
+
+/* giovanni_test.css riga 4377 */
+.recipients_dropdown {
+    display: none;
+    /* fixed (non absolute): esce dagli overflow:hidden di #chat_answers_scroll/.list_chat, che altrimenti la
+       tagliavano; la posizione (left/top) e' quindi calcolata in JS da apri_lista_destinatari_chat */
+    position: fixed;
+    width: 145px;
+    height: auto;
+    align-items: center;
+    font-weight: 600;
+    border: 3px solid #00eeff;
+    border-bottom: 3px solid #00eeff;
+    background-color: rgb(55, 55, 55);
+    font-size: 23px;
+    font-family: "Roboto Condensed", sans-serif;
+    white-space: nowrap;
+    z-index: 100000002;
+}
+
+/* giovanni_test.css riga 4395 */
+.recipients_dropdown_message {
+    display: none;
+    /* fixed (non absolute): esce dagli overflow:hidden di #chat_answers_scroll/.list_chat, che altrimenti la
+       tagliavano; la posizione (left/top) e' quindi calcolata in JS da apri_lista_destinatari_chat */
+    position: fixed;
+    width: 145px;
+    height: 258px;
+    align-items: center;
+    font-weight: 600;
+    border: 3px solid #fff;
+    border-bottom: 3px solid #fff;
+    background-color: #c57d00;
+    font-size: 23px;
+    font-family: "Roboto Condensed", sans-serif;
+    white-space: nowrap;
+    z-index: 100000002;
+}
+
+/* giovanni_test.css riga 4412 */
+#select_recipient_message {
+	position: fixed;
+    top: 239px;
+    left: 884px;
+    width: 150px;
+    min-height: 40px;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2px 6px;
+    box-sizing: border-box;
+    cursor: pointer;
+    border-radius: 5px;
+    z-index: 0;
+	
+}
+
+/* giovanni_test.css riga 4434 */
+.riga_ticket{
+	font-family: 'Saira semi Condensed', sans-serif;
+    width: 816px;
+    height: 157px;
+    margin-bottom: 15px;
+    background-color: #4e4e4e;
+    display: block;
+    /* border-bottom: 5px solid #1f1f1f; */
+	border-bottom: 5px solid #1f1f1f;
+    border-radius: 7px;
+    color: #00eeff;
+    overflow: visible;
+    cursor: pointer;
+    position: relative;
+}
+
+/* giovanni_test.css riga 4449 */
+.chat_container {
+	position: fixed;
+    height: 630px;
+    width: 816px; 
+	border-radius: 11px;
+    background-color: rgb(204 158 101 / 74%);
+    box-shadow: 0px 5px 7px 0px #1a1a1a;
+	/*background-image: url(../img/struttura-di-legno-materiale-naturale-di-fondo-struttura-senza-cuciture-marrone-di-bambu_213524-107.png);
+    background-repeat: repeat;
+	background-size: 40%;*/
+    background-position: 3px 1px;/*-33 per azienda*/ 
+    z-index: 100000000;
+    display: none; /* mostrato da cliccato_ticket() (contiene rispondi/archivia) */
+}
+
+/* giovanni_test.css riga 4463 */
+.list_chat {
+	position: absolute;
+    margin-top: auto;
+    margin-bottom: auto;
+    height: 636px;
+    width: 816px;
+    display: block;
+    overflow: hidden
+}
+
+/* giovanni_test.css riga 4472 */
+.riga_risposta {
+    height: auto;
+    width: 100%;
+    display: block;
+    position: relative;
+
+}
+
+/* giovanni_test.css riga 4479 */
+#btn_archive_ticket {
+    position: fixed;
+    width: 120px;
+    height: 170px;
+    background-color: #8b8a8a;
+    text-align: left;
+    line-height: 45px;
+    color: #f0e6e6; 
+    border-radius: 4px;
+    box-shadow: 0px 3px 7px 0px #1a1a1a;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+/* giovanni_test.css riga 4496 */
+#btn_archive_ticket:hover {
+	background-color: #474747;
+	color: #fff;
+}
+
+/* giovanni_test.css riga 4501 */
+#restore_ticket_archived {
+	display: none; /* mostrato solo da show_btn_restore() quando e' aperto un ticket archiviato */
+	position: fixed;
+    width: 200px;
+    height: 150px;
+    background-color: #333;
+    text-align: left;
+    line-height: 45px;
+    color: #f0e6e6;
+    border-radius: 4px;
+    box-shadow: 0px 3px 7px 0px #1a1a1a;
+    cursor: pointer;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+/* giovanni_test.css riga 4518 */
+#restore_ticket_archived:hover {
+	background-color: #0f8b0f;
+	color: #fff;
+}
+
+/* giovanni_test.css riga 4522 */
+#icon_restore_archived {
+	width: 120px;
+    height: 150px;
+    position: absolute;
+    flex-shrink: 0;
+    top: -22px;
+}
+
+/* giovanni_test.css riga 4529 */
+#title_restore_archived {
+	font-size: 23px;
+    color: #eee;
+    font-weight: 600;
+    position: absolute;
+    line-height: 24px;
+    top: 115px;
+    text-align: center;
+}
+
+/* giovanni_test.css riga 4538 */
+#title_archive_container {
+	font-family: "Roboto Condensed", sans-serif;
+    font-size: 25px;
+    font-weight: 600;
+	padding-bottom: 10px;
+    text-align: center;
+}
+
+/* giovanni_test.css riga 4545 */
+#btn_cancel_line_answer {
+    position: fixed;
+    width: 60px;
+    height: 60px;
+	bottom: 129px;
+    background-color: #8b8a8a;
+    font-family: "Roboto Condensed", sans-serif;
+    font-size: 25px;
+    font-weight: 600;
+    text-align: left;
+    padding-left: 3px;
+    line-height: 45px;
+    color: #f0e6e6;
+    border-radius: 4px;
+    box-shadow: 0px 3px 7px 0px #1a1a1a;
+    cursor: pointer;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+}
+
+/* giovanni_test.css riga 4566 */
+#btn_cancel_line_answer:hover {
+	background-color: #C30C00;
+	color: #fff;
+}
+
+/* giovanni_test.css riga 4570 */
+#btn_answer_chat {
+    position: fixed;
+    width: 175px;
+    height: 60px;
+    background-color: #035c03;
+    font-family: "Roboto Condensed", sans-serif;
+    font-size: 30px;
+    font-weight: 600;
+    text-align: center;
+    padding-left: 55px;
+    line-height: 45px;
+    color: #f0e6e6;
+    border-radius: 4px;
+    box-shadow: 0px 3px 7px 0px #1a1a1a;
+    cursor: pointer;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+}
+
+/* giovanni_test.css riga 4590 */
+#btn_answer_chat:hover {
+	background-color: #ffffffdd;
+	color: #4c140c;
+}
+
+/* giovanni_test.css riga 4594 */
+#btn_send_message {
+    position: fixed;
+    width: 110px;
+    top: 733px;
+    left: 946px;
+    height: 45px;
+    background-color: #c57d00;
+    font-family: "Roboto Condensed", sans-serif;
+    font-size: 25px;
+    font-weight: 600;
+    text-align: left;
+    padding-left: 10px;
+    line-height: 45px;
+    color: #ffffff;
+    border-radius: 4px;
+    box-shadow: 0px 3px 7px 0px #1a1a1a;
+    cursor: pointer;
+    display: none;
+    box-sizing: border-box;
+    white-space: nowrap;
+}
+
+/* giovanni_test.css riga 4615 */
+#btn_send_message:hover {
+	background-color: #035c03;
+	color: #ffffff;
+}
+
+/* giovanni_test.css riga 4620 */
+#chat_answer, .answer_item {
+	position: fixed;
+    top: 277px;
+    left: 410px; 
+    width: 701px;
+    height: auto;
+    border-radius: 10px;
+    right: 805px;
+	outline: none;
+    box-sizing: border-box;
+    padding: 8px 12px;
+    background-color: #fff;
+	box-shadow: 0px 5px 7px 0px #1a1a1a;
+    font-family: "Agdasima", sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: #353535;
+    z-index: 1;
+}
+
+/* giovanni_test.css riga 4639 */
+#name_sender, .answer_item .chat_answer_sender {
+	position: fixed;
+    top: 245px;
+    left: 670px;
+    width: 180px;
+    min-height: 40px;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2px 6px;
+    box-sizing: border-box;
+    font-size: 23px;
+    cursor: pointer;
+	text-transform: uppercase;
+	font-family: 'Roboto Condensed', sans-serif;
+    text-align: center;
+    border-radius: 5px;
+    color: #fff;
+    font-weight: 700;
+    z-index: 0; /* contesto di stacking locale: l'svg (z-index:-1) resta sotto il proprio sfondo invece di finire dietro lo sfondo di .answer_item */
+}
+
+/* giovanni_test.css riga 4662 */
+.chat_answer_sender_locked {
+	cursor: default;
+}
+
+/* giovanni_test.css riga 4665 */
+#name_sender_svg, .answer_item .chat_answer_sender > svg {
+	position: absolute;
+    inset: 0; /* al posto di top/left/width/height:100%: permette all'svg di seguire l'altezza auto del badge (es. nome su piu' righe) */
+    z-index: -1;
+}
+
+/* giovanni_test.css riga 4672 */
+.chat_answer_recipient {
+    position: fixed;
+    top: 239px;
+    left: 874px;
+    width: 150px;
+    min-height: 40px;
+    color: #ffffff;
+    height: auto;
+    display: flex;
+    font-family: 'Roboto Condensed', sans-serif;
+    font-size: 23px;
+    font-weight: 600;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    padding: 2px 6px;
+    box-sizing: border-box;
+    cursor: pointer;
+    border-radius: 5px;
+    z-index: 0;
+}
+
+/* giovanni_test.css riga 4693 */
+#icon_polygon_recipient {
+	position: absolute;
+    inset: 0; /* stessa logica di #name_sender_svg: l'icona riprende le dimensioni del badge che la contiene */
+    z-index: -1;
+}
+
+/* giovanni_test.css riga 4698 */
+#icon_polygon_recipient svg, #icon_polygon_recipient svg * {
+	fill: rgb(197, 125, 0); /* #c57d00 */
+}
+
+/* giovanni_test.css riga 4701 */
+.chat_answer_date {
+	color: #d9d9d9;
+    font-size: 23px;
+    border-radius: 5px;
+    min-height: 38px;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    font-weight: 500;
+    width: 150px;
+	cursor: default;
+    text-align: center;
+    z-index: 0; /* stesso motivo di .chat_answer_sender: mantiene l'svg nel proprio contesto di stacking */
+}
+
+/* giovanni_test.css riga 4717 */
+#message_date_svg, .answer_item .chat_answer_date > svg {
+	position: absolute;
+    inset: 0; /* al posto di top/left/width/height:100%: permette all'svg di seguire l'altezza auto del badge */
+    z-index: -1;
+    transform: rotate(180deg);
+}
+
+/* giovanni_test.css riga 4723 */
+.chat_answer_text {
+	    width: 100%;
+
+    height: 100%;
+    cursor: pointer;
+    line-height: 25px;
+    text-align: center;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+/* giovanni_test.css riga 4733 */
+.chat_answer_text:focus {
+	background-color: #69582C;
+}
+
+/* giovanni_test.css riga 4736 */
+.contatore_risposta {
+    position: absolute;
+    top: 2px;
+    right: 12px;
+    width: 87px;
+    height: 21px;
+    color: #000000;
+    font-size: 12px;
+    font-family: 'Space Grotesk', sans-serif;
+    letter-spacing: 1px;
+    text-align: right;
+    margin-bottom: 6px;
+}
+
+/* giovanni_test.css riga 4749 */
+.archive_square {
+	position: fixed;
+    left: 1001px;
+    top: 60px;
+    border: 1px solid white;
+    width: 40px;
+    height: 40px;
+    background-color: #2F2F2F;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+}
+
+/* giovanni_test.css riga 4762 */
+#freccia_send_message {
+    width: 30px;
+    height: 30px;
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    overflow: hidden;
+    color: #ffffff;
+    line-height: 0;
+}
+
+/* giovanni_test.css riga 4772 */
+#freccia_send_message svg {
+    display: block;
+    width: 30px;
+    height: 30px;
+}
+
+/* giovanni_test.css riga 4777 */
+.freccia_send_scorri {
+    animation: scorri_freccia_send 0.8s linear infinite;
+}
+
+/* giovanni_test.css riga 4780 */
+@keyframes scorri_freccia_send {
+    from { transform: translateX(0); }
+    to { transform: translateX(10px); }
+}
+
+/* giovanni_test.css riga 4784 */
+.filter_number_day {
+	font-family: "Roboto Condensed", sans-serif;
+    font-size: 23px;
+    width: 59px;
+    border-right: 1px solid white;
+	border-left: 1px solid white;
+    font-weight: 700;
+    padding-left: 4px;
+    color: #ffb405; 
+    background-color: rgb(0 0 0);
+    cursor: pointer;
+}
+
+/* giovanni_test.css riga 4796 */
+.filter_number_day:hover {
+	background-color: #600000;
+	color: #eee;
+	cursor: pointer;
+}
+
+/* giovanni_test.css riga 4801 */
+.filter_number_day_selected {
+	background-color: #600000;
+	color: #eee;
+	border-right: 1px solid #ffd400;
+}
+
+/* giovanni_test.css riga 4806 */
+#icon_archive {
+    width: 90px;
+	height: 120px;
+	order: -1;
+	align-items: center;
+	justify-content: center;
+	color: #f0e6e6;
+}
+
+/* giovanni_test.css riga 4814 */
+#icon_archive svg {
+	display: block;
+    width: 90px;
+	margin-top: 15px;
+	height: 120px;
+}
+
+/* giovanni_test.css riga 4820 */
+#riga_ticket_over{
+    width: 816px;
+    height: 147px;
+	position:relative;
+	top:-475px;
+	left: 0px;
+    background-color: #4e4e4e;
+    display: none;
+    /* border-bottom: 5px solid #1f1f1f; */
+    -webkit-border-radius: 7px;
+    -moz-border-radius: 7px;
+    border-radius: 7px;
+    color: #00eeff;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+/* giovanni_test.css riga 4836 */
+.riga_ticket_nome{
+	width: 672px;
+    height: 32px;
+    background-color: #414141;
+    display: block;
+    color: #00eeff;
+    position: absolute;
+    top: 0px;
+    left: 67px;
+    font-size: 22px;
+	font-weight: 600;
+    text-align: center;
+    /*border-bottom: 1px solid #676767;*/
+    line-height: 31px;
+    text-shadow: 0px 0px 3px #000;
+    box-sizing: border-box;
+}
+
+/* giovanni_test.css riga 4853 */
+.riga_ticket_messaggio{
+	width: 656px;
+    height: 83px;
+    color: #e0e0e0;
+    position: fixed;
+    top: -244px;
+    left: 75px;
+    font-size: 20px;
+    font-weight: 500;
+    text-align: center;
+    line-height: 20px;
+    display: flex;
+    gap: 3px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+/* giovanni_test.css riga 4872 */
+.cont_data_ticket{
+	width:67px;
+	height: 157px;
+	font-size: 16px;
+	text-align: center;
+	line-height: 27px;
+	color: #fff;
+	position: absolute;
+	top: 0px;
+	left: 0px;
+	background-color:#252525;
+	z-index:111;
+	-webkit-box-shadow: 0px 0px 13px 0px #1a1a1a;
+    -moz-box-shadow: 0px 0px 13px 0px #1a1a1a;
+    box-shadow: 0px 0px 13px 0px #1a1a1a;
+}
+
+/* giovanni_test.css riga 4889 */
+.cont_warning_ticket{
+	width: 77px;
+    height: 87px;
+    font-size: 16px;
+    text-align: center;
+    line-height: 27px;
+    color: #fff;
+    position: absolute;
+    top: 0px;
+    left: 739px;
+    background-color: #272727;
+}
+
+/* giovanni_test.css riga 4901 */
+.cont_warning_ticket_info{
+	width: 77px;
+    height: 82px;
+    font-size: 16px;
+    text-align: center;
+    line-height: 27px;
+    color: #fff;
+    position: absolute;
+    top: 0px;
+    left: 739px;
+    background-color: #0057bc;
+}
+
+/* giovanni_test.css riga 4913 */
+.cont_warning_ticket_warning{
+	width: 77px;
+    height: 87px;
+    font-size: 16px;
+    text-align: center;
+    line-height: 27px;
+    color: #fff;
+    position: absolute;
+    top: 0px;
+    left: 739px;
+    background-color: #6f4e00;
+}
+
+/* giovanni_test.css riga 4925 */
+.cont_warning_ticket_alert{
+	width: 77px;
+    height: 87px;
+    font-size: 16px;
+    text-align: center;
+    line-height: 27px;
+    color: #fff;
+    position: absolute;
+    top: 0px;
+    left: 739px;
+    background-color: #272727;
+}
+
+/* giovanni_test.css riga 4937 */
+.cont_warning_ticket_alarm{
+	width: 77px;
+    height: 87px;
+    font-size: 16px;
+    text-align: center;
+    line-height: 27px;
+    color: #fff;
+    position: absolute;
+    top: 0px;
+    left: 739px;
+    background-color: #272727;
+	animation: warning_ticket 1.7s ease infinite;
+}
+
+/* giovanni_test.css riga 4950 */
+@keyframes warning_ticket{
+			0% {
+				background-color:#970000;
+			}
+			50% {
+				background-color: #E90303;
+			}
+			100% {
+				background-color: #970000;
+			}
+		}
+
+/* giovanni_test.css riga 4961 */
+#btn_remind {
+	position: fixed;
+	top: 50px;
+	left: 100px;
+	background-color: #333;
+}
+
+/* giovanni_test.css riga 4967 */
+.riga_remind {
+    width: 100px;
+    height: 160px;
+    color: #e0e0e0;
+    position: fixed;
+    top: 37px;
+    left: 205px;
+	cursor: pointer; 
+    border-radius: 4px;
+    background-color: #670606;
+    font-size: 23px;
+    font-family: 'Roboto Condensed', sans-serif;
+    font-weight: 700;
+    line-height: 10px;
+    text-align: center;
+    box-shadow: 0px 3px 7px 0px #1a1a1a;
+    display: flex;
+    gap: 4px;
+    justify-content: center;
+    align-items: center;
+    z-index: 112;
+}
+
+/* giovanni_test.css riga 4989 */
+.riga_remind:hover {
+	background-color: #de0505;
+	color: #fff;
+}
+
+/* giovanni_test.css riga 4993 */
+#icon_remind {
+    position: fixed;
+    top: 45px;
+    left: 213px; 
+    height: 100px;
+    width: 80px;
+}
+
+/* giovanni_test.css riga 5000 */
+.remind_image {
+    background-image: url(../img/notifications_50dp_E0E0E0_FILL0_wght400_GRAD0_opsz48.png);
+    background-repeat: no-repeat;
+    background-size: 120%;
+    background-position: -5px 5px;
+}
+
+/* giovanni_test.css riga 5006 */
+#title_remind {
+	position: fixed;
+    top: 160px;
+    left: 213px;
+}
+
+/* giovanni_test.css riga 5011 */
+#ticket_alarm {
+    order: 3;
+    flex: 0 0 auto;
+    background-color: #333;
+    width: 80px;
+    height: 80px;
+    position: absolute;
+    top: 8px;
+    left: 376px;
+}
+
+/* giovanni_test.css riga 5021 */
+#ticket_info {
+	order: 1;
+    position: absolute;
+    flex: 0 0 auto;
+    background-color: #333;
+    width: 80px;
+    height: 80px;
+    top: 8px;
+    left: 50px;
+}
+
+/* giovanni_test.css riga 5031 */
+#ticket_disaster {
+    flex: 0 0 auto;
+    background-color: #333;
+    width: 80px;
+    height: 80px;
+    position: absolute;
+    left: 210px;
+    top: 8px;
+}
+
+/* giovanni_test.css riga 5040 */
+#ticket_emergency {
+    flex: 0 0 auto;
+    order: 4;
+    background-color: #333;
+    width: 81px;
+    height: 80px;
+    position: absolute;
+    top: 8px;
+    left: 536px;
+}
+
+/* giovanni_test.css riga 5050 */
+.title_gravity {
+	font-family: "Roboto Condensed", sans-serif;
+	font-size: 20px;
+	font-weight: 600;
+	color: #000;
+	position: absolute;
+	top: 92px;
+	white-space: nowrap;
+	text-align: center;
+}
+
+/* giovanni_test.css riga 5060 */
+#alarm_gravity {
+	left: 416px;
+	transform: translateX(-50%);
+}
+
+/* giovanni_test.css riga 5064 */
+#info_gravity {
+	left: 90px;
+	transform: translateX(-50%);
+}
+
+/* giovanni_test.css riga 5068 */
+#disaster_gravity {
+	left: 250px;
+	transform: translateX(-50%);
+}
+
+/* giovanni_test.css riga 5072 */
+#emergency_gravity {
+	left: 577px;
+	transform: translateX(-50%);
+}
+
+/* giovanni_test.css riga 5076 */
+#icon_fire_svg {
+    width: 81px;
+    height: 71px;
+    transition: fill 0.2s ease;
+	cursor: pointer;
+}
+
+/* giovanni_test.css riga 5082 */
+#ticket_info svg {
+    width: 81px;
+    height: 71px;
+    transition: fill 0.2s ease;
+	cursor: pointer;
+
+}
+
+/* giovanni_test.css riga 5089 */
+#ticket_disaster svg {
+    width: 81px;
+    height: 71px;
+    transition: fill 0.2s ease;
+	cursor: pointer;
+
+}
+
+/* giovanni_test.css riga 5096 */
+#ticket_emergency svg {
+    width: 81px;
+    height: 71px;
+    transition: fill 0.2s ease;
+	cursor: pointer;
+
+}
+
+/* giovanni_test.css riga 5103 */
+#ticket_alarm:hover svg {
+    fill: rgb(255, 212, 0);
+}
+
+/* giovanni_test.css riga 5106 */
+#ticket_info:hover svg {
+    fill: rgb(255, 212, 0);
+}
+
+/* giovanni_test.css riga 5109 */
+#ticket_disaster:hover svg {
+    fill: rgb(255, 212, 0);
+}
+
+/* giovanni_test.css riga 5112 */
+#ticket_emergency:hover svg {
+    fill: rgb(255, 212, 0);
+}
+
+/* giovanni_test.css riga 5115 */
+#riga_ticket_reply_new {
+	visibility: hidden;
+}
+
+/* giovanni_test.css riga 5118 */
+#texture_buttons {
+	position: fixed;
+    top: 208px;
+    left: 1186px;
+    width: 66px;
+    height: 183px;
+    background-color: #414141;
+    border-radius: 5px;
+}
+
+/* giovanni_test.css riga 5127 */
+#texture_1 {
+	position: fixed;
+    top: 219px;
+    left: 1197px;
+	background-color: rgb(204 158 101 / 74%)
+}
+
+/* giovanni_test.css riga 5133 */
+#texture_2 {
+	position: fixed;
+    top: 278px;
+    left: 1197px;
+	background-color: rgb(201 197 197 / 74%);
+}
+
+/* giovanni_test.css riga 5139 */
+#texture_3 {
+	position: fixed;
+    top: 337px;
+    left: 1197px;
+	background-color: rgb(34 33 33 / 80%);
+
+}
+
+/* giovanni_test.css riga 5146 */
+.texture_square {
+	background-color: red;
+    width: 40px;
+    height: 40px;	
+	cursor: pointer;
+	border: 2px solid white; 
+}
+
+/* giovanni_test.css riga 5153 */
+.texture_square:hover,
+.texture_square:active {
+	outline: 5px groove red;
+    outline-width: 5px;
+	outline-offset: -2px;
+}
+
+/* giovanni_test.css riga 5159 */
+.cont_reply_ticket{
+    width: 77px;
+    height: 82px;
+    font-size: 16px;
+    text-align: center;
+    line-height: 27px;
+    color: #fff;
+    position: absolute;
+    top: 75px;
+    left: 739px;
+   }
+
+/* giovanni_test.css riga 5170 */
+.cont_numero_reply{
+width: 77px;
+    height: 43px;
+    font-size: 45px;
+
+    text-align: center;
+    line-height: 43px;
+    font-weight: 600;
+    color: #cb8e00;
+    position: relative;
+    top: 24px;
+    left: 0px;
+    background-color: #be070700;
+}
+
+/* giovanni_test.css riga 5184 */
+.cont_label_risposte_ticket{
+	width: 77px;
+    height: 16px;
+    font-size: 12px;
+    text-align: center;
+    line-height: 16px;
+    font-weight: 600;
+    color: #878787;
+    position: relative;
+    top: -35px;
+    left: 0px;
+    background-color: transparent;
+}
+
+/* giovanni_test.css riga 5197 */
+.riga_ticket_infobar{
+	font-family: 'Saira semi Condensed', sans-serif;
+    width: 592px;
+    height: 32px;
+    background-color:#000000;
+    position: absolute;
+    top: 124px;
+    left: 67px;
+    font-size: 21px;
+	font-weight: 600;
+    text-align: center;
+    /*border-top: 1px solid #676767;*/
+    line-height: 33px;
+    display: flex;	
+	color: #ffb405;
+    gap: 5px;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+	overflow:hidden;
+}
+
+/* giovanni_test.css riga 5218 */
+#riga_infobar_new{
+	justify-content: flex-start;
+    text-align: left;
+    background-color: #000000;
+    padding: 0 15px;
+    font-size: 21px;
+    font-weight: 600;
+    color: #ffb405;
+    box-sizing: border-box;
+    gap: 15px;
+    overflow: visible;
+}
+
+/* giovanni_test.css riga 5233 */
+#riga_ticket_new{
+	overflow: visible;
+}
+
+/* giovanni_test.css riga 5239 */
+#recipients_placeholder_new {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	font-size: 18px;
+	color: #8a8a8a;
+	pointer-events: none;
+}
+
+/* giovanni_test.css riga 5252 */
+#filter_tickets {
+	background-color: rgb(127, 104, 78);
+    position: fixed;
+    top: 64px;
+    left: 357px;
+    width: 828px;
+    border-radius: 5px;
+    height: 50px;
+    border: 2px solid gray;
+    display: none;
+    z-index: 113;
+}
+
+/* giovanni_test.css riga 5264 */
+#filter_recipient {
+    font-family: "Agdasima", sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+    color: #fff;
+    position: fixed;
+    top: 79px;
+    left: 398px;
+}
+
+/* giovanni_test.css riga 5274 */
+#filter_gravity {
+	font-family: "Agdasima", sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+    position: fixed;
+    color: #fff;
+    top: 79px;
+    left: 832px;
+	
+}
+
+/* giovanni_test.css riga 5284 */
+#select_recipient {
+	font-family: "Roboto Condensed", sans-serif;
+    font-size: 22px;
+    background-color: #000000;
+    position: fixed;
+    top: 74px;
+    font-weight: 600;
+    height: 35px;
+    color: #fff;
+    text-align: center;
+    line-height: 36px;
+    border-radius: 5px;
+    left: 612px;
+    width: 180px;
+    cursor: pointer;
+}
+
+/* giovanni_test.css riga 5300 */
+#dropdown_recipients {
+	font-family: "Roboto Condensed", sans-serif;
+    background-color: #2F2F2F;
+    position: fixed;
+    top: 103px;
+    font-weight: 600;
+    height: 264px;
+    border: 2px solid rgb(155, 24, 26);
+    border-bottom: 2px solid rgb(155, 24, 26);
+    color: #fff;
+    font-size: 21px;
+    letter-spacing: 1px;
+    font-family: "Agdasima", sans-serif;
+    padding: 0 0px;
+    outline: none;
+    left: 612px;
+    width: 180px;
+    display: none;
+    z-index: 9000;
+}
+
+/* giovanni_test.css riga 5320 */
+.recipients_ticket {
+	font-family: "Roboto Condensed", sans-serif;
+	font-size: 18px;
+	font-weight: 600;
+	border-bottom: 2px solid rgb(155, 24, 26);
+	color: #fff; 
+	cursor: pointer;
+}
+
+/* giovanni_test.css riga 5328 */
+.recipients_ticket:hover {
+	background-color: #2b9f11;
+	cursor: pointer;
+}
+
+/* giovanni_test.css riga 5332 */
+.recipients_ticket.selected {
+	background-color: #2b9f11;
+	color: #fff;
+}
+
+/* giovanni_test.css riga 5357 */
+.icon_gravity_svg {
+	display: block;
+	flex-shrink: 0;
+}
+
+/* giovanni_test.css riga 5361 */
+.gravity_square {
+	position: fixed;
+    left: 1001px;
+    top: 60px;
+    border: 1px solid white;
+    width: 40px;
+    height: 40px;
+    background-color: #2F2F2F;
+    display: flex;
+    align-items: center;
+	cursor: pointer; 
+    justify-content: center;
+    box-sizing: border-box;
+}
+
+/* giovanni_test.css riga 5375 */
+.gravity_square_selected {
+	background-color: #000000;
+	border: 1px solid #ffd400;
+}
+
+/* giovanni_test.css riga 5381 */
+.cont_data_day{
+	font-family: 'Saira extra Condensed', sans-serif;
+    font-size: 57px;
+    font-weight: 600;
+    width: 100%;
+    height: 43px;
+    line-height: 43px;
+    color: #ffb405;
+    position: relative;
+    top: 11px;
+    left: 0px;
+    overflow: hidden;
+}
+
+/* giovanni_test.css riga 5394 */
+.cont_data_month{
+	font-family: 'Saira semi Condensed', sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+    width: 100%;
+    height: 30px;
+    line-height: 30px;
+    color: #ffb405;
+    position: relative;
+    top: 13px;
+    left: 0px;
+    overflow: hidden;
+}
+
+/* giovanni_test.css riga 5407 */
+.cont_data_year{
+    font-family: 'Saira semi Condensed', sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+    width: 100%;
+    height: 33px;
+    line-height: 34px;
+    color: #a1a1a1;
+    position: relative;
+    top: 52px;
+    left: 0px;
+    overflow: hidden;
+    background-color: #000000;
+}
+
+/* giovanni_test.css riga 5421 */
+.cont_data_diff{
+    font-family: 'Saira semi Condensed', sans-serif;
+    font-size: 12px;
+    font-weight: 607;
+    width: 100%;
+    height: 17px;
+    line-height: 17px;
+    color: #7b7b7b;
+    position: relative;
+    top: -1px;
+    left: 0px;
+    overflow: hidden;
+}
+
+/* giovanni_test.css riga 5434 */
+.riga_tipo_argomento{
+    font-family: 'Saira semi Condensed', sans-serif;
+    font-size: 17px;
+    font-weight: 600;
+    width: 141px;
+    height: 32px;
+    line-height: 33px;
+    color: #d9d9d9;
+    position: relative;
+    top: -183px;
+    left: 598px;
+    overflow: hidden;
+    background-color: #003ea5;
+    text-align: center;
+	/*border-top: 1px solid #676767;*/
+}
+
+/* giovanni_test.css riga 5450 */
+#recipients_dropdown_dest_new {
+	left: 102px;
+    top: 32px;
+    bottom: 666px;
+    display: block;
+}
+
+/* giovanni_test.css riga 5456 */
+.recipients{
+	height: 22px;
+    line-height: 23px;
+    padding: 0px 7px 0px 14px;
+    font-size: 23px;
+    border-bottom: 1px solid #eeee;
+    border-radius: 0;
+    background-color: #272727;
+    color: #cdcdcd;
+    cursor: pointer;
+    transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+/* giovanni_test.css riga 5468 */
+.recipients:hover {
+	color: #fff;
+	background-color: #c30a0a;
+}
+
+/* giovanni_test.css riga 5472 */
+.recipients.selected {
+	color: #fff;
+	background-color: #c30a0a;
+}
+
+/* giovanni_test.css riga 5476 */
+.recipient_message {
+	height: auto;
+    cursor: pointer;
+    line-height: 28px; 
+    padding: 0px 3px 0px 3px;
+    font-size: 23px;
+    border-radius: 5px;
+    border-bottom: 1px solid #00eeff;
+    color: #cdcdcd;
+    transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+/* giovanni_test.css riga 5487 */
+.recipient_message:hover {
+	color: #cdcdcd; 
+	background-color: #c30a0a;
+}
+
+/* giovanni_test.css riga 5491 */
+.recipient_message_chat {
+	height: auto;
+    cursor: pointer;
+    line-height: 28px; 
+    padding: 0px 3px 0px 3px;
+    font-size: 23px;
+    border-radius: 5px;
+    border-bottom: 1px solid #fff;
+    color: #000000;
+    transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+/* giovanni_test.css riga 5502 */
+.recipient_message_chat:hover {
+	color: #cdcdcd;
+	background-color: #c30a0a;
+}
+
+/* giovanni_test.css riga 5508 */
+.recipient_message_chat.selected {
+	color: #fff;
+	background-color: #2b9f11;
+}
+
+/* giovanni_test.css riga 5513 */
+#btn_archive_tickets {
+	position: fixed;
+    width: 180px;
+    height: 45px;
+    background-color: #2F2F2F;
+    bottom: 79px;
+    font-family: "Roboto Condensed", sans-serif;
+    font-size: 25px;
+    font-weight: 600;
+    text-align: left;
+    overflow: hidden;
+    padding-left: 16px;
+    display: none;
+    line-height: 45px;
+    color: #00eeff;
+    border-radius: 4px;
+    box-shadow: 0px 3px 7px 0px #1a1a1a;
+    cursor: pointer;
+}
+
+/* giovanni_test.css riga 5532 */
+#btn_archive_tickets:hover {
+	background-color: #8a8a8a;
+	color: #000000;
+}
+
+/* giovanni_test.css riga 5536 */
+#archived_ticket_list  {
+    position: fixed;
+    top: 0px;
+    width: 830px;
+    left: 0px;
+    height: 680px;
+    background-color: rgb(143 137 128);
+    box-shadow: 0px 3px 7px 0px #1a1a1a;
+    overflow: hidden;
+    z-index: 15;
+    display: none;
+}
+
+/* giovanni_test.css riga 5548 */
+.lista_ticket_archiviati {
+	position: absolute;
+	width: 816px;
+	left: 7px;
+	top: 68px;
+	height: 680px;
+	overflow-y: hidden;
+	outline: none;
+}
+
+/* giovanni_test.css riga 5557 */
+.delete_ticket_archived {
+	position: fixed;
+	width: 57px;
+	height: 57px;
+	display: none;
+	border-radius: 4px;
+	cursor: pointer;
+	z-index: 900001;
+	background-color: #333;
+}
+
+/* giovanni_test.css riga 5567 */
+.delete_ticket_archived:hover {
+	background-color: rgb(154, 2, 2);
+}
+
+/* giovanni_test.css riga 5570 */
+#close_tickets_archived {
+	position: fixed;
+	top: 0px;
+	left: 0px;
+	width: 57px;
+	height: 57px;
+	border-radius: 4px;
+	background-color: #1e1a1a;
+	display: none;
+	cursor: pointer;
+	transition: background-color 77ms linear;
+}
+
+/* giovanni_test.css riga 5582 */
+#close_tickets_archived svg {
+	width: 57px;
+	height: 57px;
+}
+
+/* giovanni_test.css riga 5586 */
+#close_tickets_archived:hover {
+	background-color: #c30a0a;
+}
+
+/* giovanni_test.css riga 5589 */
+#title_archived {
+	position: absolute;
+    top: 0px;
+    left: 415px;
+    width: 832px;
+    line-height: 47px;
+    height: 50px;
+    transform: translateX(-50%);
+    background-color: #353535;
+    box-shadow: 0 3px 8px 0 rgba(0, 0, 0, 0.6);
+    color: #fff;
+    font-family: 'Agdasima', sans-serif;
+    font-size: 30px;
+    font-weight: 600;
+    text-align: center;
+	display: none;
+	 z-index: 100000;
+}
+
+/* giovanni_test.css riga 5613 */
+#riga_infobar_new {
+	color: transparent;
+	width: 531px;
+}
+
+/* giovanni_test.css riga 5617 */
+#chiudi_new_ticket{
+    width: 57px;
+    height: 57px;
+	top: 309px;
+	left: 1165px;
+	right: 0px;
+    border-radius: 4px;
+	background-size: 100%;
+	position: fixed;
+	font-weight: 800;
+	background-position: 0px -1px;
+	background-repeat: no-repeat;
+    display: none;
+	cursor: pointer;
+	-webkit-transition: background-color 77ms linear;
+    -ms-transition: background-color 77ms linear;
+    -o-transition: background-color 77ms linear;
+    transition: background-color 77ms linear;
+}
+
+/* giovanni_test.css riga 5636 */
+#chiudi_new_ticket:hover {
+    background-color: #000000;
+    color: #fff
+}
+
+/* giovanni_test.css riga 5692 */
+#close_open_ticket{
+    width: 57px;
+    height: 57px;
+    top: 37px;
+    left: 1310px;
+    right: 0px;
+    border-radius: 4px;
+    background-size: 100%;
+    position: fixed;
+    font-weight: 800;
+    background-position: 0px -1px;
+    background-repeat: no-repeat;
+    cursor: pointer;
+    transition: background-color 77ms linear;
+    display: none; /* mostrato da cliccato_ticket() */
+}
+
+/* giovanni_test.css riga 5708 */
+#close_open_ticket:hover {
+    background-color: #000000;
+    color: #fff
+}
+
+/* giovanni_test.css riga 5712 */
+#close_ticket_new {
+    fill: rgb(255, 0, 0);
+}
+
+/* giovanni_test.css riga 5715 */
+#close_open_ticket:hover #close_ticket_new {
+    fill: #fff;
+}
+
+/* giovanni_test.css riga 5719 */
+#pulsante_salva_ticket{
+	width: 230px;
+    height: 50px;
+    position: fixed;
+    top: 517px;
+    left: 650px;
+    margin-left: -30px;
+    font-family: 'Saira semi Condensed', sans-serif;
+    font-size: 30px;
+    font-weight: 700;
+    text-align: center;
+    line-height: 50px;
+    background-color: #cb8e00;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    user-select: none;
+    white-space: nowrap;
+    overflow-x: hidden;
+    overflow-y: hidden;
+    z-index: 137;
+	border-radius: 7px;
+	text-shadow: 2px 2px 0px #333;
+	-moz-box-shadow: 3px 3px 7px 0px #1a1a1a;
+	box-shadow: 3px 3px 7px 0px #1a1a1a;
+	display: none;
+}
+
+/* giovanni_test.css riga 5746 */
+#pulsante_salva_ticket:hover{
+	color:#ffffff;
+	-webkit-box-shadow: 1px 1px 7px 0px #1a1a1a;
+	-moz-box-shadow: 1px 1px 7px 0px #1a1a1a;
+	box-shadow: 1px 1px 7px 0px #1a1a1a;
+}
+
+/* giovanni_test.css riga 7290 */
+#chat_answers_scroll {
+	position: absolute;
+    top: 11px;
+    bottom: 11px;
+    width: 100%;
+    height: 610px;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+/* giovanni_test.css riga 7299 */
+#chat_answers_scroll .answer_item {
+	position: relative;
+	top: auto;
+	left: auto;
+	right: auto;
+	/* margine verticale >= 32px/30px: spazio per chat_answer_sender (top:-32px) e chat_answer_date (bottom:-30px),
+	   che sporgono fuori dal box della riga; con soli 7px venivano tagliati dall'overflow:hidden di #chat_answers_scroll */
+	margin: 40px auto 32px auto;
+	/* deve restare visible: chat_answer_sender/chat_answer_date sporgono fuori da questo box (top/bottom negativi) */
+	overflow: visible;
+}
+
+/* giovanni_test.css riga 7310 */
+#chat_answers_scroll .answer_item:first-child {
+	margin-top: 52px;
+	padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+/* giovanni_test.css riga 7315 */
+#chat_answers_scroll .answer_item .chat_answer_sender {
+	position: absolute;
+	top: -32px;
+	left: 20%;
+	margin-left: -90px;
+}
+
+/* giovanni_test.css riga 7323 */
+#chat_answers_scroll .answer_item .chat_answer_recipient {
+	position: absolute;
+    top: -32px;
+    left: 57%;
+    margin-left: 110px;
+}
+
+/* giovanni_test.css riga 7329 */
+#chat_answers_scroll .answer_item .chat_answer_date {
+	position: absolute;
+    bottom: -30px;
+    left: 510px;
+}
+
+/* giovanni_test.css riga 7334 */
+#chat_answers_scroll .answer_item .chat_answer_sender:focus,
+#chat_answers_scroll .answer_item .chat_answer_text:focus {
+	outline: none;
+}
+
+/* giovanni_test.css riga 7339 */
+#chat_answers_scroll .answer_item .chat_answer_sender_text {
+	display: block;
+	width: 100%;
+	height: 100%;
+	outline: none;
+	cursor: default;
+}
+
+/* giovanni_test.css riga 7347 */
+#chat_answers_scroll .answer_item .chat_answer_sender_text,
+#chat_answers_scroll .answer_item .chat_answer_text {
+	text-transform: uppercase;
+}
+
+/* giovanni_test.css riga 7355 */
+.chat_answer_recipient_text {
+	display: block;
+	width: 100%;
+	/* senza min-width:0 un flex item con contenuto nowrap non scende mai sotto la sua larghezza intrinseca
+	   (min-width:auto di default): il badge verrebbe spinto ad allargarsi invece di scrollare in orizzontale */
+	min-width: 0;
+	height: 100%;
+	outline: none;
+	cursor: default;
+	text-transform: uppercase;
+	white-space: nowrap;
+	overflow-x: auto;
+	overflow-y: hidden;
+}
+
+/* giovanni_test.css riga 7374 */
+#procione {
+	position: fixed;
+	/* left non e' piu' percentuale statica: viene calcolato in cambio_dimensione_finestra()
+	   (main071.php), ancorato a #top_menu_ticket, cosi' #procione si sposta assieme agli altri elementi
+	   quando la finestra cambia dimensione o la sidebar si apre/chiude. top resta fisso a 0 */
+	top: 0px;
+	width: 777px;
+	height: 57px;
+	display: none;
+	box-sizing: border-box;
+	border-radius: 8px;
+	background-color: rgba(40, 34, 28, 0.85);
+	border: 2px solid #c57d00;
+	z-index: 50;
+}
+
+/* giovanni_test.css riga 7390 */
+#procione .ui-slider-range {
+	background-color: #c57d00;
+}
+
+/* giovanni_test.css riga 7395 */
+#procione .ui-slider-handle {
+	top: 0;
+	width: 130px;
+    height: 54px;
+	margin-top: 0px;
+    margin-left: -1px;
+    box-sizing: border-box;
+    border-radius: 6px;
+    background-color: #8b8b8b;
+    border: 1px solid #ffb405;
+    outline: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* giovanni_test.css riga 7414 */
+#procione .ui-slider-handle-animata {
+	transition: left 0.2s ease;
+}
+
+/* giovanni_test.css riga 7421 */
+#procione .slider-tip {
+	font-family: 'Roboto Condensed', sans-serif;
+	font-size: 18px;
+	font-weight: 700;
+	color: #fff;
+	text-align: center;
+	white-space: nowrap;
+	text-transform: uppercase;
+	pointer-events: none;
+}
+
+/* giovanni_test.css riga 7431 */
+#procione .slider-tip-da {
+}
+
+/* giovanni_test.css riga 7433 */
+#procione .slider-tip-a {
+}
+
+/* giovanni_test.css riga 7437 */
+#procione .ui_slider_handle_right {
+	width: 120px;
+    height: 54px;
+    margin-left: 654px;
+    margin-top: -53px;
+}
+
+/* giovanni_test.css riga 10014 */
+.contatore_rubrica_archiviati {
+    position: absolute;
+    top: 9px;
+    left: 135px;
+    width: 40px;
+    height: 28px;
+    margin-left: 7px;
+    min-width: 20px;
+    border-radius: 4px;
+    background-color: #434343;
+    border: 1px solid #7c7c7c;
+    color: #fff;
+    font-size: 17px;
+    font-weight: 700;
+    box-sizing: border-box;
+    text-shadow: 1px 1px 3px #000;
+}
+
+/* giovanni_test.css riga 10031 */
+.contatore_ticket_totale {
+    position: absolute;
+    top: 15px;
+    left: 97px;
+    width: 40px;
+    height: 28px;
+    margin-left: 7px;
+    min-width: 20px;
+    border-radius: 4px;
+    background-color: #434343;
+    border: 1px solid #7c7c7c;
+    color: #fff;
+    font-size: 17px;
+    font-weight: 700;
+    box-sizing: border-box;
+	text-shadow: 1px 1px 3px #000;
+}
+
+/* giovanni_test.css riga 10048 */
+.contatore_ticket_totale_alert {   
+    background-color: #ff0000;
+    color: #fff;
+}
+
+/* giovanni_test.css riga 10061 */
+.contatore_ticket_num {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 100%;
+	background-color: red;
+    transform: translateY(-50%);
+    text-align: center;
+}
+
+/* giovanni_test.css riga 10070 */
+.contatore_ticket_alert {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 100%;
+	background-color: red;
+    transform: translateY(-50%);
+    text-align: center;
+}
+
+/* giovanni_test.css riga 11607 */
+.field_dropdown {
+    position: fixed;
+    top: 334px;
+    left: 927px;
+    width: 140px;
+    background-color: #003ea5;
+    z-index: 9000;
+    overflow-y: auto;
+    display: none;
+}
+
+/* giovanni_test.css riga 11617 */
+.field_tipo_electro {
+ background_color: #ad4607;
+}
+
+/* giovanni_test.css riga 11620 */
+.field_tipo:hover {
+	background-color:red;
+}
+
+/* giovanni_test.css riga 12266 */
+#container_riga_ticket_new {
+    width: 816px;
+    position: absolute;
+    bottom: 7px;
+    left: 10px;
+    top: 179px;
+    background-color: #676767;
+    z-index: 117;
+    /*overflow: hidden;*/
+    border-radius: 11px;
+    display: none;
+}
+
+/* giovanni_test.css riga 12278 */
+#selector_gravity {
+    width: 0px;
+    position: absolute;
+    right: 79px;
+    height: 121px;
+    top: 2px;
+    background-color: #cb8e00;
+    z-index: 167;
+    overflow: hidden;
+    border-radius: 5px;
+	display: flex;
+	justify-content: center;
+    align-items: center;
+	gap:11px;
+}
+
+/* giovanni_test.css riga 12298 */
+#recipients_ticker {
+	flex: 1 1 auto;
+	overflow: hidden;
+	height: 100%;
+	position: relative;
+}
+
+/* giovanni_test.css riga 12304 */
+#recipients_list {
+	position: absolute;
+    top: 0;
+    left: 2px;
+    display: flex;
+    align-items: center;
+    font-weight: 600;
+    flex-direction: row;
+    width: max-content;
+    height: 100%;
+    gap: 7px;
+    font-size: 17px;
+    font-family: "Roboto Condensed", sans-serif;
+    white-space: nowrap;
+}
+
+/* giovanni_test.css riga 12319 */
+.recipients_dropdown {
+    display: none;
+    /* fixed (non absolute): esce dagli overflow:hidden di #chat_answers_scroll/.list_chat, che altrimenti la
+       tagliavano; la posizione (left/top) e' quindi calcolata in JS da apri_lista_destinatari_chat */
+    position: fixed;
+    width: 145px;
+    height: auto;
+    align-items: center;
+    font-weight: 600;
+    border: 3px solid #00eeff;
+    border-bottom: 3px solid #00eeff;
+    background-color: rgb(55, 55, 55);
+    font-size: 23px;
+    font-family: "Roboto Condensed", sans-serif;
+    white-space: nowrap;
+    z-index: 100000002;
+}
+
+/* giovanni_test.css riga 12336 */
+#select_recipient_message {
+	position: fixed;
+    top: 239px;
+    left: 884px;
+    width: 150px;
+    min-height: 40px;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2px 6px;
+    box-sizing: border-box;
+    cursor: pointer;
+    border-radius: 5px;
+    z-index: 0;
+	
+}
+
+/* giovanni_test.css riga 12358 */
+.riga_ticket{
+	font-family: 'Saira semi Condensed', sans-serif;
+    width: 816px;
+    height: 157px;
+    margin-bottom: 15px;
+    background-color: #4e4e4e;
+    display: block;
+    /* border-bottom: 5px solid #1f1f1f; */
+	border-bottom: 5px solid #1f1f1f;
+    border-radius: 7px;
+    color: #00eeff;
+    overflow: visible;
+    cursor: pointer;
+    position: relative;
+}
+
+/* giovanni_test.css riga 12373 */
+.chat_container {
+	position: fixed;
+    height: 630px;
+    width: 816px; 
+	border-radius: 11px;
+    background-color: rgb(204 158 101 / 74%);
+    box-shadow: 0px 5px 7px 0px #1a1a1a;
+	/*background-image: url(../img/struttura-di-legno-materiale-naturale-di-fondo-struttura-senza-cuciture-marrone-di-bambu_213524-107.png);
+    background-repeat: repeat;
+	background-size: 40%;*/
+    background-position: 3px 1px;/*-33 per azienda*/ 
+    z-index: 100000000;
+    display: none; /* mostrato da cliccato_ticket() (contiene rispondi/archivia) */
+}
+
+/* giovanni_test.css riga 12387 */
+.list_chat {
+	position: absolute;
+    margin-top: auto;
+    margin-bottom: auto;
+    height: 636px;
+    width: 816px;
+    display: block;
+    overflow: hidden
+}
+
+/* giovanni_test.css riga 12396 */
+.riga_risposta {
+    height: auto;
+    width: 100%;
+    display: block;
+    position: relative;
+
+}
+
+/* giovanni_test.css riga 12403 */
+#btn_archive_ticket {
+    position: fixed;
+    width: 120px;
+    height: 170px;
+    background-color: #8b8a8a;
+    text-align: left;
+    line-height: 45px;
+    color: #f0e6e6; 
+    border-radius: 4px;
+    box-shadow: 0px 3px 7px 0px #1a1a1a;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+/* giovanni_test.css riga 12420 */
+#btn_archive_ticket:hover {
+	background-color: #474747;
+	color: #fff;
+}
+
+/* giovanni_test.css riga 12424 */
+#title_archive_container {
+	font-family: "Roboto Condensed", sans-serif;
+    font-size: 25px;
+    font-weight: 600;
+	padding-bottom: 10px;
+    text-align: center;
+}
+
+/* giovanni_test.css riga 12431 */
+#btn_cancel_line_answer {
+    position: fixed;
+    width: 60px;
+    height: 60px;
+	bottom: 129px;
+    background-color: #8b8a8a;
+    font-family: "Roboto Condensed", sans-serif;
+    font-size: 25px;
+    font-weight: 600;
+    text-align: left;
+    padding-left: 3px;
+    line-height: 45px;
+    color: #f0e6e6;
+    border-radius: 4px;
+    box-shadow: 0px 3px 7px 0px #1a1a1a;
+    cursor: pointer;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+}
+
+/* giovanni_test.css riga 12452 */
+#btn_cancel_line_answer:hover {
+	background-color: #C30C00;
+	color: #fff;
+}
+
+/* giovanni_test.css riga 12456 */
+#btn_answer_chat {
+    position: fixed;
+    width: 175px;
+    height: 60px;
+    background-color: #035c03;
+    font-family: "Roboto Condensed", sans-serif;
+    font-size: 30px;
+    font-weight: 600;
+    text-align: center;
+    padding-left: 55px;
+    line-height: 45px;
+    color: #f0e6e6;
+    border-radius: 4px;
+    box-shadow: 0px 3px 7px 0px #1a1a1a;
+    cursor: pointer;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+}
+
+/* giovanni_test.css riga 12476 */
+#btn_answer_chat:hover {
+	background-color: #ffffffdd;
+	color: #4c140c;
+}
+
+/* giovanni_test.css riga 12480 */
+#btn_send_message {
+    position: fixed;
+    width: 110px;
+    top: 733px;
+    left: 946px;
+    height: 45px;
+    background-color: #c57d00;
+    font-family: "Roboto Condensed", sans-serif;
+    font-size: 25px;
+    font-weight: 600;
+    text-align: left;
+    padding-left: 10px;
+    line-height: 45px;
+    color: #ffffff;
+    border-radius: 4px;
+    box-shadow: 0px 3px 7px 0px #1a1a1a;
+    cursor: pointer;
+    display: none;
+    box-sizing: border-box;
+    white-space: nowrap;
+}
+
+/* giovanni_test.css riga 12501 */
+#btn_send_message:hover {
+	background-color: #035c03;
+	color: #ffffff;
+}
+
+/* giovanni_test.css riga 12506 */
+#chat_answer, .answer_item {
+	position: fixed;
+    top: 277px;
+    left: 410px; 
+    width: 701px;
+    height: auto;
+    border-radius: 10px;
+    right: 805px;
+	outline: none;
+    box-sizing: border-box;
+    padding: 8px 12px;
+    background-color: #fff;
+	box-shadow: 0px 5px 7px 0px #1a1a1a;
+    font-family: "Agdasima", sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: #353535;
+    z-index: 1;
+}
+
+/* giovanni_test.css riga 12525 */
+#name_sender, .answer_item .chat_answer_sender {
+	position: fixed;
+    top: 245px;
+    left: 670px;
+    width: 180px;
+    min-height: 40px;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2px 6px;
+    box-sizing: border-box;
+    font-size: 23px;
+    cursor: pointer;
+	text-transform: uppercase;
+	font-family: 'Roboto Condensed', sans-serif;
+    text-align: center;
+    border-radius: 5px;
+    color: #fff;
+    font-weight: 700;
+    z-index: 0; /* contesto di stacking locale: l'svg (z-index:-1) resta sotto il proprio sfondo invece di finire dietro lo sfondo di .answer_item */
+}
+
+/* giovanni_test.css riga 12548 */
+.chat_answer_sender_locked {
+	cursor: default;
+}
+
+/* giovanni_test.css riga 12551 */
+#name_sender_svg, .answer_item .chat_answer_sender > svg {
+	position: absolute;
+    inset: 0; /* al posto di top/left/width/height:100%: permette all'svg di seguire l'altezza auto del badge (es. nome su piu' righe) */
+    z-index: -1;
+}
+
+/* giovanni_test.css riga 12556 */
+.chat_answer_date {
+	color: #d9d9d9;
+    font-size: 23px;
+    border-radius: 5px;
+    min-height: 38px;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    font-weight: 500;
+    width: 150px;
+	cursor: default;
+    text-align: center;
+    z-index: 0; /* stesso motivo di .chat_answer_sender: mantiene l'svg nel proprio contesto di stacking */
+}
+
+/* giovanni_test.css riga 12572 */
+#message_date_svg, .answer_item .chat_answer_date > svg {
+	position: absolute;
+    inset: 0; /* al posto di top/left/width/height:100%: permette all'svg di seguire l'altezza auto del badge */
+    z-index: -1;
+    transform: rotate(180deg);
+}
+
+/* giovanni_test.css riga 12578 */
+.chat_answer_text {
+	    width: 100%;
+
+    height: 100%;
+    cursor: pointer;
+    line-height: 25px;
+    text-align: center;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+/* giovanni_test.css riga 12588 */
+.chat_answer_text:focus {
+	background-color: #69582C;
+}
+
+/* giovanni_test.css riga 12591 */
+.contatore_risposta {
+    position: absolute;
+    top: 2px;
+    right: 12px;
+    width: 87px;
+    height: 21px;
+    color: #000000;
+    font-size: 12px;
+    font-family: 'Space Grotesk', sans-serif;
+    letter-spacing: 1px;
+    text-align: right;
+    margin-bottom: 6px;
+}
+
+/* giovanni_test.css riga 12604 */
+.archive_square {
+	position: fixed;
+    left: 1001px;
+    top: 60px;
+    border: 1px solid white;
+    width: 40px;
+    height: 40px;
+    background-color: #2F2F2F;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+}
+
+/* giovanni_test.css riga 12617 */
+#freccia_send_message {
+    width: 30px;
+    height: 30px;
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    overflow: hidden;
+    color: #ffffff;
+    line-height: 0;
+}
+
+/* giovanni_test.css riga 12627 */
+#freccia_send_message svg {
+    display: block;
+    width: 30px;
+    height: 30px;
+}
+
+/* giovanni_test.css riga 12632 */
+.freccia_send_scorri {
+    animation: scorri_freccia_send 0.8s linear infinite;
+}
+
+/* giovanni_test.css riga 12635 */
+@keyframes scorri_freccia_send {
+    from { transform: translateX(0); }
+    to { transform: translateX(10px); }
+}
+
+/* giovanni_test.css riga 12639 */
+.filter_number_day {
+	font-family: "Roboto Condensed", sans-serif;
+    font-size: 23px;
+    width: 59px;
+    border-right: 1px solid white;
+	border-left: 1px solid white;
+    font-weight: 700;
+    padding-left: 4px;
+    color: #ffb405; 
+    background-color: rgb(0 0 0);
+    cursor: pointer;
+}
+
+/* giovanni_test.css riga 12651 */
+.filter_number_day:hover {
+	background-color: #600000;
+	color: #eee;
+	cursor: pointer;
+}
+
+/* giovanni_test.css riga 12656 */
+.filter_number_day_selected {
+	background-color: #600000;
+	color: #eee;
+	border-right: 1px solid #ffd400;
+}
+
+/* giovanni_test.css riga 12661 */
+#icon_archive {
+    width: 90px;
+	height: 120px;
+	order: -1;
+	align-items: center;
+	justify-content: center;
+	color: #f0e6e6;
+}
+
+/* giovanni_test.css riga 12669 */
+#icon_archive svg {
+	display: block;
+    width: 90px;
+	margin-top: 15px;
+	height: 120px;
+}
+
+/* giovanni_test.css riga 12675 */
+#riga_ticket_over{
+    width: 816px;
+    height: 147px;
+	position:relative;
+	top:-475px;
+	left: 0px;
+    background-color: #4e4e4e;
+    display: none;
+    /* border-bottom: 5px solid #1f1f1f; */
+    -webkit-border-radius: 7px;
+    -moz-border-radius: 7px;
+    border-radius: 7px;
+    color: #00eeff;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+/* giovanni_test.css riga 12691 */
+.riga_ticket_nome{
+	width: 672px;
+    height: 32px;
+    background-color: #414141;
+    display: block;
+    color: #00eeff;
+    position: absolute;
+    top: 0px;
+    left: 67px;
+    font-size: 22px;
+	font-weight: 600;
+    text-align: center;
+    /*border-bottom: 1px solid #676767;*/
+    line-height: 31px;
+    text-shadow: 0px 0px 3px #000;
+    box-sizing: border-box;
+}
+
+/* giovanni_test.css riga 12708 */
+.riga_ticket_messaggio{
+	width: 656px;
+    height: 83px;
+    color: #e0e0e0;
+    position: fixed;
+    top: -244px;
+    left: 75px;
+    font-size: 20px;
+    font-weight: 500;
+    text-align: center;
+    line-height: 20px;
+    display: flex;
+    gap: 3px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+/* giovanni_test.css riga 12728 */
+.riga_ticket_messaggio{
+	display: flex;
+	flex-direction: column;
+	justify-content: flex-start;
+	align-items: center;
+	overflow-y: auto;
+	padding: 14px 10px 0;
+	text-align: center;
+}
+
+/* giovanni_test.css riga 12737 */
+.riga_ticket_messaggio > span{
+	display: block;
+	max-width: 100%;
+	margin: auto 0;
+	text-align: center;
+	white-space: pre-wrap;
+	overflow-wrap: anywhere;
+	word-break: break-word;
+}
+
+/* giovanni_test.css riga 12747 */
+#riga_nome_new:empty:before,
+#ticket_messaggio_new:empty:before {
+	content: attr(data-placeholder);
+	color: #8a8a8a;
+}
+
+/* giovanni_test.css riga 12753 */
+#riga_nome_new:focus:before,
+#ticket_messaggio_new:focus:before {
+	content: "";
+}
+
+/* giovanni_test.css riga 12757 */
+.cont_data_ticket{
+	width:67px;
+	height: 157px;
+	font-size: 16px;
+	text-align: center;
+	line-height: 27px;
+	color: #fff;
+	position: absolute;
+	top: 0px;
+	left: 0px;
+	background-color:#252525;
+	z-index:111;
+	-webkit-box-shadow: 0px 0px 13px 0px #1a1a1a;
+    -moz-box-shadow: 0px 0px 13px 0px #1a1a1a;
+    box-shadow: 0px 0px 13px 0px #1a1a1a;
+}
+
+/* giovanni_test.css riga 12774 */
+.cont_warning_ticket{
+	width: 77px;
+    height: 87px;
+    font-size: 16px;
+    text-align: center;
+    line-height: 27px;
+    color: #fff;
+    position: absolute;
+    top: 0px;
+    left: 739px;
+    background-color: #272727;
+}
+
+/* giovanni_test.css riga 12786 */
+.cont_warning_ticket_info{
+	width: 77px;
+    height: 87px;
+    font-size: 20px;
+    text-align: center;
+    line-height: 146px;
+    color: #fff;
+    position: relative;
+    top: -189px;
+    left: 739px;
+    background-color: #0057bc;
+}
+
+/* giovanni_test.css riga 12798 */
+.cont_warning_ticket_warning{
+	width: 77px;
+    height: 87px;
+    font-size: 16px;
+    text-align: center;
+    line-height: 27px;
+    color: #fff;
+    position: absolute;
+    top: 0px;
+    left: 739px;
+    background-color: #6f4e00;
+}
+
+/* giovanni_test.css riga 12810 */
+.cont_warning_ticket_alert{
+	width: 77px;
+    height: 87px;
+    font-size: 16px;
+    text-align: center;
+    line-height: 27px;
+    color: #fff;
+    position: absolute;
+    top: 0px;
+    left: 739px;
+    background-color: #272727;	
+}
+
+/* giovanni_test.css riga 12822 */
+#icon_select_gravity {
+	position: fixed;
+    top: 315px;
+    left: 1095px;
+    width: 60px;
+    height: 60px;
+}
+
+/* giovanni_test.css riga 12829 */
+.placeholder_gravity {
+	background-image: url("../img/priority_high_35dp_E0E0E0_FILL0_wght400_GRAD0_opsz40.png");
+	background-size: 100%;
+	background-repeat: no-repeat;
+}
+
+/* giovanni_test.css riga 12834 */
+.cont_warning_ticket_alarm{
+	width: 77px;
+    height: 87px;
+    font-size: 16px;
+    text-align: center;
+    line-height: 27px;
+    color: #fff;
+    position: absolute;
+    top: 0px;
+    left: 739px;
+    background-color: #272727;
+	animation: warning_ticket 1.7s ease infinite;
+}
+
+/* giovanni_test.css riga 12847 */
+@keyframes warning_ticket{
+			0% {
+				background-color:#970000;
+			}
+			50% {
+				background-color: #E90303;
+			}
+			100% {
+				background-color: #970000;
+			}
+		}
+
+/* giovanni_test.css riga 12858 */
+#btn_remind {
+	position: fixed;
+	top: 50px;
+	left: 100px;
+	background-color: #333;
+}
+
+/* giovanni_test.css riga 12864 */
+.riga_remind {
+    width: 100px;
+    height: 160px;
+    color: #e0e0e0;
+    position: fixed;
+    top: 37px;
+    left: 205px;
+	cursor: pointer; 
+    border-radius: 4px;
+    background-color: #670606;
+    font-size: 23px;
+    font-family: 'Roboto Condensed', sans-serif;
+    font-weight: 700;
+    line-height: 10px;
+    text-align: center;
+    box-shadow: 0px 3px 7px 0px #1a1a1a;
+    display: flex;
+    gap: 4px;
+    justify-content: center;
+    align-items: center;
+    z-index: 112;
+}
+
+/* giovanni_test.css riga 12886 */
+.riga_remind:hover {
+	background-color: #de0505;
+	color: #fff;
+}
+
+/* giovanni_test.css riga 12890 */
+#icon_remind {
+    position: fixed;
+    top: 45px;
+    left: 213px; 
+    height: 100px;
+    width: 80px;
+}
+
+/* giovanni_test.css riga 12897 */
+.remind_image {
+    background-image: url(../img/notifications_50dp_E0E0E0_FILL0_wght400_GRAD0_opsz48.png);
+    background-repeat: no-repeat;
+    background-size: 120%;
+    background-position: -5px 5px;
+}
+
+/* giovanni_test.css riga 12903 */
+#title_remind {
+    top: 160px;
+    left: 213px;
+}
+
+/* giovanni_test.css riga 12907 */
+#ticket_alarm {
+    order: 3;
+    flex: 0 0 auto;
+    background-color: #333;
+    width: 80px;
+    height: 80px;
+}
+
+/* giovanni_test.css riga 12914 */
+#ticket_info {
+    order: 1;
+    flex: 0 0 auto;
+	background-color: #333;
+    width: 80px;
+    height: 80px;
+}
+
+/* giovanni_test.css riga 12921 */
+#ticket_disaster {
+    order: 2;
+    flex: 0 0 auto;
+    background-color: #333;
+    width: 80px;
+    height: 80px;
+}
+
+/* giovanni_test.css riga 12928 */
+#ticket_emergency {
+    flex: 0 0 auto;
+    order: 4;
+    background-color: #333;
+    width: 81px;
+    height: 80px;
+}
+
+/* giovanni_test.css riga 12935 */
+#icon_fire_svg {
+    width: 81px;
+    height: 71px;
+    transition: fill 0.2s ease;
+	cursor: pointer;
+}
+
+/* giovanni_test.css riga 12941 */
+#ticket_info svg {
+    width: 81px;
+    height: 71px;
+    transition: fill 0.2s ease;
+	cursor: pointer;
+
+}
+
+/* giovanni_test.css riga 12948 */
+#ticket_disaster svg {
+    width: 81px;
+    height: 71px;
+    transition: fill 0.2s ease;
+	cursor: pointer;
+
+}
+
+/* giovanni_test.css riga 12955 */
+#ticket_emergency svg {
+    width: 81px;
+    height: 71px;
+    transition: fill 0.2s ease;
+	cursor: pointer;
+
+}
+
+/* giovanni_test.css riga 12962 */
+#ticket_alarm:hover svg {
+    fill: rgb(255, 212, 0);
+}
+
+/* giovanni_test.css riga 12965 */
+#ticket_info:hover svg {
+    fill: rgb(255, 212, 0);
+}
+
+/* giovanni_test.css riga 12968 */
+#ticket_disaster:hover svg {
+    fill: rgb(255, 212, 0);
+}
+
+/* giovanni_test.css riga 12971 */
+#ticket_emergency:hover svg {
+    fill: rgb(255, 212, 0);
+}
+
+/* giovanni_test.css riga 12974 */
+#riga_ticket_reply_new {
+	visibility: hidden;
+}
+
+/* giovanni_test.css riga 12977 */
+#texture_buttons {
+	position: fixed;
+    top: 208px;
+    left: 1186px;
+    width: 66px;
+    height: 183px;
+    background-color: #414141;
+    border-radius: 5px;
+}
+
+/* giovanni_test.css riga 12986 */
+#texture_1 {
+	position: fixed;
+    top: 219px;
+    left: 1197px;
+	background-color: rgb(204 158 101 / 74%)
+}
+
+/* giovanni_test.css riga 12992 */
+#texture_2 {
+	position: fixed;
+    top: 278px;
+    left: 1197px;
+	background-color: rgb(201 197 197 / 74%);
+}
+
+/* giovanni_test.css riga 12998 */
+#texture_3 {
+	position: fixed;
+    top: 337px;
+    left: 1197px;
+	background-color: rgb(34 33 33 / 80%);
+
+}
+
+/* giovanni_test.css riga 13005 */
+.texture_square {
+	background-color: red;
+    width: 40px;
+    height: 40px;	
+	cursor: pointer;
+	border: 2px solid white; 
+}
+
+/* giovanni_test.css riga 13012 */
+.texture_square:hover,
+.texture_square:active {
+	outline: 5px groove red;
+    outline-width: 5px;
+	outline-offset: -2px;
+}
+
+/* giovanni_test.css riga 13018 */
+.cont_reply_ticket{
+    width: 77px;
+    height: 82px;
+    font-size: 16px;
+    text-align: center;
+    line-height: 27px;
+    color: #fff;
+    position: absolute;
+    top: 75px;
+    left: 739px;
+   }
+
+/* giovanni_test.css riga 13029 */
+.cont_numero_reply{
+width: 77px;
+    height: 43px;
+    font-size: 45px;
+
+    text-align: center;
+    line-height: 43px;
+    font-weight: 600;
+    color: #cb8e00;
+    position: relative;
+    top: 24px;
+    left: 0px;
+    background-color: #be070700;
+}
+
+/* giovanni_test.css riga 13043 */
+.cont_label_risposte_ticket{
+	width: 77px;
+    height: 16px;
+    font-size: 12px;
+    text-align: center;
+    line-height: 16px;
+    font-weight: 600;
+    color: #878787;
+    position: relative;
+    top: -35px;
+    left: 0px;
+    background-color: transparent;
+}
+
+/* giovanni_test.css riga 13056 */
+.riga_ticket_infobar{
+	font-family: 'Saira semi Condensed', sans-serif;
+    width: 592px;
+    height: 32px;
+    background-color:#000000;
+    position: absolute;
+    top: 124px;
+    left: 67px;
+    font-size: 21px;
+	font-weight: 600;
+    text-align: center;
+    /*border-top: 1px solid #676767;*/
+    line-height: 33px;
+    display: flex;	
+	color: #ffb405;
+    gap: 5px;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+	overflow:hidden;
+}
+
+/* giovanni_test.css riga 13077 */
+#riga_infobar_new{
+	justify-content: flex-start;
+    text-align: left;
+    background-color: #000000;
+    padding: 0 15px;
+    font-size: 21px;
+    font-weight: 600;
+    color: #ffb405;
+    box-sizing: border-box;
+    gap: 15px;
+    overflow: visible;
+}
+
+/* giovanni_test.css riga 13092 */
+#riga_ticket_new{
+	overflow: visible;
+}
+
+/* giovanni_test.css riga 13098 */
+#recipients_placeholder_new {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	font-size: 18px;
+	color: #8a8a8a;
+	pointer-events: none;
+}
+
+/* giovanni_test.css riga 13111 */
+#filter_tickets {
+	background-color: rgb(127, 104, 78);
+    position: fixed;
+    top: 64px;
+    left: 357px;
+    width: 828px;
+    border-radius: 5px;
+    height: 50px;
+    border: 2px solid gray;
+    display: none;
+    z-index: 113;
+}
+
+/* giovanni_test.css riga 13123 */
+#filter_recipient {
+    font-family: "Agdasima", sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+    color: #fff;
+    position: fixed;
+    top: 79px;
+    left: 398px;
+}
+
+/* giovanni_test.css riga 13133 */
+#filter_gravity {
+	font-family: "Agdasima", sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+    position: fixed;
+    color: #fff;
+    top: 79px;
+    left: 832px;
+	
+}
+
+/* giovanni_test.css riga 13143 */
+#select_recipient {
+	font-family: "Roboto Condensed", sans-serif;
+    font-size: 22px;
+    background-color: #000000;
+    position: fixed;
+    top: 74px;
+    font-weight: 600;
+    height: 35px;
+    color: #fff;
+    text-align: center;
+    line-height: 36px;
+    border-radius: 5px;
+    left: 612px;
+    width: 180px;
+    cursor: pointer;
+}
+
+/* giovanni_test.css riga 13159 */
+#dropdown_recipients {
+	font-family: "Roboto Condensed", sans-serif;
+    background-color: #2F2F2F;
+    position: fixed;
+    top: 103px;
+    font-weight: 600;
+    height: 264px;
+    border: 2px solid rgb(155, 24, 26);
+    border-bottom: 2px solid rgb(155, 24, 26);
+    color: #fff;
+    font-size: 21px;
+    letter-spacing: 1px;
+    font-family: "Agdasima", sans-serif;
+    padding: 0 0px;
+    outline: none;
+    left: 612px;
+    width: 180px;
+    display: none;
+    z-index: 9000;
+}
+
+/* giovanni_test.css riga 13179 */
+.recipients_ticket {
+	font-family: "Roboto Condensed", sans-serif;
+	font-size: 18px;
+	font-weight: 600;
+	border-bottom: 2px solid rgb(155, 24, 26);
+	color: #fff; 
+	cursor: pointer;
+}
+
+/* giovanni_test.css riga 13187 */
+.recipients_ticket:hover {
+	background-color: #2b9f11;
+	cursor: pointer;
+}
+
+/* giovanni_test.css riga 13191 */
+.recipients_ticket.selected {
+	background-color: #2b9f11;
+	color: #fff;
+}
+
+/* giovanni_test.css riga 13216 */
+.icon_gravity_svg {
+	display: block;
+	flex-shrink: 0;
+}
+
+/* giovanni_test.css riga 13220 */
+.gravity_square {
+	position: fixed;
+    left: 1001px;
+    top: 60px;
+    border: 1px solid white;
+    width: 40px;
+    height: 40px;
+    background-color: #2F2F2F;
+    display: flex;
+    align-items: center;
+	cursor: pointer; 
+    justify-content: center;
+    box-sizing: border-box;
+}
+
+/* giovanni_test.css riga 13234 */
+.gravity_square_selected {
+	background-color: #000000;
+	border: 1px solid #ffd400;
+}
+
+/* giovanni_test.css riga 13239 */
+.cont_data_day{
+	font-family: 'Saira extra Condensed', sans-serif;
+    font-size: 57px;
+    font-weight: 600;
+    width: 100%;
+    height: 43px;
+    line-height: 43px;
+    color: #ffb405;
+    position: relative;
+    top: 11px;
+    left: 0px;
+    overflow: hidden;
+}
+
+/* giovanni_test.css riga 13252 */
+.cont_data_month{
+	font-family: 'Saira semi Condensed', sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+    width: 100%;
+    height: 30px;
+    line-height: 30px;
+    color: #ffb405;
+    position: relative;
+    top: 13px;
+    left: 0px;
+    overflow: hidden;
+}
+
+/* giovanni_test.css riga 13265 */
+.cont_data_year{
+    font-family: 'Saira semi Condensed', sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+    width: 100%;
+    height: 33px;
+    line-height: 34px;
+    color: #a1a1a1;
+    position: relative;
+    top: 52px;
+    left: 0px;
+    overflow: hidden;
+    background-color: #000000;
+}
+
+/* giovanni_test.css riga 13279 */
+.cont_data_diff{
+    font-family: 'Saira semi Condensed', sans-serif;
+    font-size: 12px;
+    font-weight: 607;
+    width: 100%;
+    height: 17px;
+    line-height: 17px;
+    color: #7b7b7b;
+    position: relative;
+    top: -1px;
+    left: 0px;
+    overflow: hidden;
+}
+
+/* giovanni_test.css riga 13292 */
+.riga_tipo_argomento{
+    font-family: 'Saira semi Condensed', sans-serif;
+    font-size: 17px;
+    font-weight: 600;
+    width: 141px;
+    height: 32px;
+    line-height: 33px;
+    color: #d9d9d9;
+    position: relative;
+    top: -183px;
+    left: 598px;
+    overflow: hidden;
+    background-color: #003ea5;
+    text-align: center;
+	/*border-top: 1px solid #676767;*/
+}
+
+/* giovanni_test.css riga 13308 */
+.recipients{
+	height: 22px;
+    line-height: 23px;
+    padding: 0px 7px 0px 14px;
+    font-size: 23px;
+    border-bottom: 1px solid #eeee;
+    border-radius: 0;
+    background-color: #272727;
+    color: #cdcdcd;
+    cursor: pointer;
+    transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+/* giovanni_test.css riga 13320 */
+.recipients:hover {
+	color: #fff;
+	background-color: #c30a0a;
+}
+
+/* giovanni_test.css riga 13324 */
+.recipients.selected {
+	color: #fff;
+	background-color: #c30a0a;
+}
+
+/* giovanni_test.css riga 13328 */
+.recipient_message {
+	height: auto;
+    cursor: pointer;
+    line-height: 28px; 
+    padding: 0px 3px 0px 3px;
+    font-size: 23px;
+    border-radius: 5px;
+    border-bottom: 1px solid #00eeff;
+    color: #cdcdcd;
+    transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+/* giovanni_test.css riga 13339 */
+.recipient_message:hover {
+	color: #cdcdcd; 
+	background-color: #c30a0a;
+}
+
+/* giovanni_test.css riga 13344 */
+#btn_archive_tickets {
+	position: fixed;
+    width: 180px;
+    height: 45px;
+    background-color: #2F2F2F;
+    bottom: 79px;
+    font-family: "Roboto Condensed", sans-serif;
+    font-size: 25px;
+    font-weight: 600;
+    text-align: left;
+    overflow: hidden;
+    padding-left: 16px;
+    display: none;
+    line-height: 45px;
+    color: #00eeff;
+    border-radius: 4px;
+    box-shadow: 0px 3px 7px 0px #1a1a1a;
+    cursor: pointer;
+}
+
+/* giovanni_test.css riga 13363 */
+#btn_archive_tickets:hover {
+	background-color: #8a8a8a;
+	color: #000000;
+}
+
+/* giovanni_test.css riga 13367 */
+#archived_ticket_list  {
+    position: fixed;
+    top: 0px;
+    width: 830px;
+    left: 0px;
+    height: 680px;
+    background-color: rgb(143 137 128);
+    box-shadow: 0px 3px 7px 0px #1a1a1a;
+    overflow: hidden;
+    z-index: 15;
+    display: none;
+}
+
+/* giovanni_test.css riga 13379 */
+.lista_ticket_archiviati {
+	position: absolute;
+	width: 816px;
+	left: 7px;
+	top: 10px;
+	height: 680px;
+	overflow-y: hidden;
+	outline: none;
+}
+
+/* giovanni_test.css riga 13388 */
+#close_tickets_archived {
+	position: fixed;
+	top: 0px;
+	left: 0px;
+	width: 57px;
+	height: 57px;
+	border-radius: 4px;
+	background-color: #1e1a1a;
+	display: none;
+	cursor: pointer;
+	transition: background-color 77ms linear;
+}
+
+/* giovanni_test.css riga 13400 */
+#close_tickets_archived svg {
+	width: 57px;
+	height: 57px;
+}
+
+/* giovanni_test.css riga 13404 */
+#close_tickets_archived:hover {
+	background-color: #c30a0a;
+}
+
+/* giovanni_test.css riga 13407 */
+#title_archived {
+	position: absolute;
+    top: 0px;
+    left: 415px;
+    width: 830px;
+    line-height: 47px;
+    height: 50px;
+    transform: translateX(-50%);
+    background-color: #353535;
+    box-shadow: 0 3px 8px 0 rgba(0, 0, 0, 0.6);
+    color: #fff;
+    font-family: 'Agdasima', sans-serif;
+    font-size: 30px;
+    font-weight: 600;
+    text-align: center;
+	display: none;
+}
+
+/* giovanni_test.css riga 13430 */
+#riga_infobar_new {
+	color: transparent;
+	width: 612px;
+}
+
+/* giovanni_test.css riga 13434 */
+#chiudi_new_ticket{
+    width: 57px;
+    height: 57px;
+	top: 309px;
+	left: 1165px;
+	right: 0px;
+    border-radius: 4px;
+	background-size: 100%;
+	position: fixed;
+	font-weight: 800;
+	background-position: 0px -1px;
+	background-repeat: no-repeat;
+    display: none;
+	cursor: pointer;
+	-webkit-transition: background-color 77ms linear;
+    -ms-transition: background-color 77ms linear;
+    -o-transition: background-color 77ms linear;
+    transition: background-color 77ms linear;
+}
+
+/* giovanni_test.css riga 13453 */
+#chiudi_new_ticket:hover {
+    background-color: #000000;
+    color: #fff
+}
+
+/* giovanni_test.css riga 13457 */
+#close_open_ticket{
+    width: 57px;
+    height: 57px;
+    top: 37px;
+    left: 1310px;
+    right: 0px;
+    border-radius: 4px;
+    background-size: 100%;
+    position: fixed;
+    font-weight: 800;
+    background-position: 0px -1px;
+    background-repeat: no-repeat;
+    cursor: pointer;
+    transition: background-color 77ms linear;
+    display: none; /* mostrato da cliccato_ticket() */
+}
+
+/* giovanni_test.css riga 13473 */
+#close_open_ticket:hover {
+    background-color: #000000;
+    color: #fff
+}
+
+/* giovanni_test.css riga 13477 */
+#close_ticket_new {
+    fill: rgb(255, 0, 0);
+}
+
+/* giovanni_test.css riga 13480 */
+#close_open_ticket:hover #close_ticket_new {
+    fill: #fff;
+}
+
+/* giovanni_test.css riga 13484 */
+#pulsante_salva_ticket{
+	width: 230px;
+    height: 50px;
+    position: fixed;
+    top: 517px;
+    left: 650px;
+    margin-left: -30px;
+    font-family: 'Saira semi Condensed', sans-serif;
+    font-size: 30px;
+    font-weight: 700;
+    text-align: center;
+    line-height: 50px;
+    background-color: #cb8e00;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    user-select: none;
+    white-space: nowrap;
+    overflow-x: hidden;
+    overflow-y: hidden;
+    z-index: 137;
+	border-radius: 7px;
+	text-shadow: 2px 2px 0px #333;
+	-moz-box-shadow: 3px 3px 7px 0px #1a1a1a;
+	box-shadow: 3px 3px 7px 0px #1a1a1a;
+	display: none;
+}
+
+/* giovanni_test.css riga 13511 */
+#pulsante_salva_ticket:hover{
+	color:#ffffff;
+	-webkit-box-shadow: 1px 1px 7px 0px #1a1a1a;
+	-moz-box-shadow: 1px 1px 7px 0px #1a1a1a;
+	box-shadow: 1px 1px 7px 0px #1a1a1a;
+}
+
+/* giovanni_test.css riga 14774 */
+#chat_answers_scroll {
+	position: absolute;
+    top: 11px;
+    bottom: 11px;
+    width: 100%;
+    height: 610px;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+/* giovanni_test.css riga 14783 */
+#chat_answers_scroll .answer_item {
+	position: relative;
+	top: auto;
+	left: auto;
+	right: auto;
+	/* margine verticale >= 32px/30px: spazio per chat_answer_sender (top:-32px) e chat_answer_date (bottom:-30px),
+	   che sporgono fuori dal box della riga; con soli 7px venivano tagliati dall'overflow:hidden di #chat_answers_scroll */
+	margin: 40px auto 32px auto;
+	/* deve restare visible: chat_answer_sender/chat_answer_date sporgono fuori da questo box (top/bottom negativi) */
+	overflow: visible;
+}
+
+/* giovanni_test.css riga 14794 */
+#chat_answers_scroll .answer_item:first-child {
+	margin-top: 72px;
+	padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+/* giovanni_test.css riga 14799 */
+#chat_answers_scroll .answer_item .chat_answer_sender {
+	position: absolute;
+	top: -32px;
+	left: 20%;
+	margin-left: -90px;
+}
+
+/* giovanni_test.css riga 14805 */
+#chat_answers_scroll .answer_item .chat_answer_date {
+	position: absolute;
+    bottom: -30px;
+    left: 510px;
+}
+
+/* giovanni_test.css riga 14810 */
+#chat_answers_scroll .answer_item .chat_answer_sender:focus,
+#chat_answers_scroll .answer_item .chat_answer_text:focus {
+	outline: none;
+}
+
+/* giovanni_test.css riga 14815 */
+#chat_answers_scroll .answer_item .chat_answer_sender_text {
+	display: block;
+	width: 100%;
+	height: 100%;
+	outline: none;
+	cursor: default;
+}
+
+/* giovanni_test.css riga 14823 */
+#chat_answers_scroll .answer_item .chat_answer_sender_text,
+#chat_answers_scroll .answer_item .chat_answer_text {
+	text-transform: uppercase;
+}
+
+/* giovanni_test.css riga 15858 */
+.riga_ticket_stato {
+	font-family: 'Saira semi Condensed', sans-serif;
+    flex: 0 0 auto;
+    height: 32px;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 90px;
+    line-height: 31px;
+    padding: 0 8px;
+    font-size: 21px;
+    font-weight: 600;
+    text-align: center;
+    color: #fff;
+    background-color: #000;
+    border: 1px solid #fff;
+    box-sizing: border-box;
+}
