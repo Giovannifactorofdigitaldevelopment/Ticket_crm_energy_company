@@ -1,8 +1,9 @@
 <?php
-$host   = '31.11.38.21';
-$user   = 'Sql1912322';
-$pass   = '1173151Asx.x37';
-$dbname = 'Sql1912322_3';
+require __DIR__ . '/config.php'; // credenziali DB: file escluso da Git
+$host   = DB_HOST;
+$user   = DB_USER;
+$pass   = DB_PASS;
+$dbname = DB_NAME;
 
 header('Content-Type: application/json');
 
@@ -42,3 +43,4 @@ try {
     echo json_encode(["error" => $e->getMessage()]);
 }
 ?>
+
