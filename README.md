@@ -22,9 +22,9 @@ Intervento straordinario: segnalazione che richiede un'azione immediata e un int
 I ticket possono inoltre essere associati a uno dei seguenti settori aziendali: fotovoltaico, termoidraulico, elettrico
 
 
-Immagine di esempio 
+###ticket in fase di creazione
 
-
+https://github.com/Giovannifactorofdigitaldevelopment/Ticket_crm_energy_company/blob/main_branch/Screenshot%202026-12-15%20112142.png
 
 
 
